@@ -1,0 +1,185 @@
+/* Reset + Basic Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #0056b3;
+  padding: 1px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  height: 60px;
+}
+
+header .logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+.hero {
+  position: relative;
+  background: url('images/background.jpeg') no-repeat center top;
+  background-size: contain; /* show full image */
+  background-color: #f4f4f4; /* fills empty areas around image */
+  background-attachment: fixed;
+  height: 400px; /* reduce hero height */
+  text-align: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+    filter: brightness(1.1) contrast(1.1);
+}
+/* Hero Section */
+
+/* Dark overlay */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+/* Hero text container */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+/* Hero Button */
+.main-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: 500;
+}
+
+.main-btn:hover {
+  background: #0056b3;
+}
+
+/* Roles Section */
+.roles {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.roles h2 {
+  color: #007bff;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.role-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.role-card {
+  background: black;
+  color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  padding: 20px;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.role-card:hover {
+  transform: translateY(-5px);
+}
+
+.role-card h3 {
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+.role-card button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.role-card button:hover {
+  background: #0056b3;
+}
+
+/* Footer */
+footer {
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .hero {
+    height: 70vh;
+  }
+  .hero h1 {
+    font-size: 32px;
+  }
+  .hero p {
+    font-size: 16px;
+  }
+  .role-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}

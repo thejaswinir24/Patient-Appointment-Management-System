@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Appointment Management System</title>
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">🏥 Patient Appointment Management System</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="about.html">About</a>
+      <a href="patient_register.php">Login</a> 
+      <a href="contact.html">Contact</a>
+      <a href="feedback.php">Patient Feedback</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Our Patient Appointment Management System</h1>
+      <p>Book your doctor appointments online anytime, anywhere.</p>
+      <button class="main-btn">Book Your Appointment</button>
+    </div>
+  </section>
+
+  <!-- Roles Section -->
+  <section class="roles">
+    <h2>Login as</h2>
+    <div class="role-container">
+      <div class="role-card">
+        <h3>👤 Patient</h3>
+        <p>Book appointments and view your reports.</p>
+        <button onclick="location.href='patient_register.html'">Login</button>
+      </div>
+      <div class="role-card">
+        <h3>🩺 Doctor</h3>
+        <p>Manage your schedule and appointments.</p>
+        <button onclick="location.href='doctor_login.php'">Login</button>
+      </div>
+      <div class="role-card">
+        <h3>🔑 Admin</h3>
+        <p>Manage users, doctors, and appointment data.</p>
+        <button onclick="location.href='admin_login.html'">Login</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Patient Appointment Management System | Contact: hospital@gmail.com</p>
+  </footer>
+</body>
+</html>
